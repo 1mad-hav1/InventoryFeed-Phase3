@@ -14,11 +14,7 @@ public class ErrorCodeUtil {
 
 		// Database
 		ERROR_MESSAGES.put(ErrorCodeConstants.DB_CONNECTION_ERROR_CODE, MessageConstants.DB_CONNECTION_ERROR_MESSAGE);
-		ERROR_MESSAGES.put(ErrorCodeConstants.DB_INSERT_ERROR_CODE, MessageConstants.DB_INSERT_ERROR_MESSAGE);
-		ERROR_MESSAGES.put(ErrorCodeConstants.DB_FETCH_ERROR_CODE, MessageConstants.DB_FETCH_ERROR_MESSAGE);
-		ERROR_MESSAGES.put(ErrorCodeConstants.DB_FETCH_ALL_ERROR_CODE, MessageConstants.DB_FETCH_ALL_ERROR_MESSAGE);
-		ERROR_MESSAGES.put(ErrorCodeConstants.DB_DELETE_ERROR_CODE, MessageConstants.DB_DELETE_ERROR_MESSAGE);
-		ERROR_MESSAGES.put(ErrorCodeConstants.DB_UPDATE_ERROR_CODE, MessageConstants.DB_UPDATE_ERROR_MESSAGE);
+		ERROR_MESSAGES.put(ErrorCodeConstants.DB_INSERT_FAILED_ERROR_CODE, MessageConstants.DB_INSERT_FAILED_ERROR_MESSAGE);
 		ERROR_MESSAGES.put(ErrorCodeConstants.DB_ROLLBACK_FAIL_ERROR_CODE, MessageConstants.DB_ROLLBACK_FAIL_ERROR_MESSAGE);
 		ERROR_MESSAGES.put(ErrorCodeConstants.DB_CLOSE_RESOURCE_FAIL_ERROR_CODE, MessageConstants.DB_CLOSE_RESOURCE_FAIL_ERROR_MESSAGE);
 
@@ -33,7 +29,7 @@ public class ErrorCodeUtil {
 
 		// General I/O
 		ERROR_MESSAGES.put(ErrorCodeConstants.IO_EXCEPTION_ERROR_CODE, MessageConstants.IO_EXCEPTION_ERROR_MESSAGE);
-
+		ERROR_MESSAGES.put(ErrorCodeConstants.DB_SQLEXCEPTION_ERROR_CODE, MessageConstants.DB_SQLEXCEPTION_ERROR_MESSAGE);
 	}
 
 	public static String getErrorMessage(String errorCode) {

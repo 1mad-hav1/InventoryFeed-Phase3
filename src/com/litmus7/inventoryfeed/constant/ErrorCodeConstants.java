@@ -5,11 +5,7 @@ public class ErrorCodeConstants {
 	
 	//Database
 	public static final String DB_CONNECTION_ERROR_CODE = "DB-100";
-    public static final String DB_INSERT_ERROR_CODE = "DB-200";
-    public static final String DB_FETCH_ERROR_CODE = "DB-201";
-    public static final String DB_FETCH_ALL_ERROR_CODE = "DB-201";
-    public static final String DB_DELETE_ERROR_CODE = "DB-202";
-    public static final String DB_UPDATE_ERROR_CODE = "DB-203";
+    public static final String DB_INSERT_FAILED_ERROR_CODE = "DB-200";
     public static final String DB_ROLLBACK_FAIL_ERROR_CODE = "DB-300";
     public static final String DB_CLOSE_RESOURCE_FAIL_ERROR_CODE = "DB-301";
     
@@ -24,6 +20,6 @@ public class ErrorCodeConstants {
 	public static final String READ_FILE_LIST_ERROR_CODE = "DIR-100";
 
 	public static final String IO_EXCEPTION_ERROR_CODE = "IO-100";
+	public static final String DB_SQLEXCEPTION_ERROR_CODE = "SQL-100";
 
-	public static final Object DB_SQLEXCEPTION_ERROR_CODE = "SQL-100";
 }

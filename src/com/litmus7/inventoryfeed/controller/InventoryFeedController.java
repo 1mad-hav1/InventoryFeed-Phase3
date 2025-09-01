@@ -30,23 +30,23 @@ public class InventoryFeedController {
 			Map<String, Integer> processedFilesInfo = inventoryFeedService.processInventoryFolder(inputFolderName);
 			response.setSuccess(true);
 
-			if (processedFilesInfo.get("processed") != 0) {
-				response.setMessage("Files processed successfully");
-				int addedFiles = processedFilesInfo.get("processed") - processedFilesInfo.get("error");
+			if (processedFilesInfo.get("totalFilesAccessed") != 0) {
+				response.setMessage("CSV Files processed successfully");
+				int addedFiles = processedFilesInfo.get("totalFilesAccessed") - processedFilesInfo.get("error");
 				if (processedFilesInfo.get("error") == 0)
 					response.setMessage(
 							response.getMessage() + "\n Inventory records from all files were successfully added.");
-				else if (processedFilesInfo.get("error") == processedFilesInfo.get("processed"))
+				else if (processedFilesInfo.get("error") == processedFilesInfo.get("totalFilesAccessed"))
 					response.setMessage(
-							response.getMessage() + "\n All files from the folder were corrupted.");
+							response.getMessage() + "\n All csv files from the folder were corrupted.");
 				else {
 					response.setMessage(response.getMessage() + "\n Inventory records from " + addedFiles
 							+ " files were successfully added." + "\n" + processedFilesInfo.get("error")
 							+ " were corrupted files.");
 				}
 				logger.info(
-						"Files processed successfully for folder {}. \t Total number of files processed: {}, Number of files added to DB: {}, Number of corrupted files: {} ",
-						inputFolderName, processedFilesInfo.get("processed"), addedFiles,
+						"CSV Files processed successfully for folder {}. \t Total number of files processed: {}, Number of files added to DB: {}, Number of corrupted files: {} ",
+						inputFolderName, processedFilesInfo.get("totalFilesAccessed"), addedFiles,
 						processedFilesInfo.get("error"));
 			}
 		} catch (InventoryServiceException e) {

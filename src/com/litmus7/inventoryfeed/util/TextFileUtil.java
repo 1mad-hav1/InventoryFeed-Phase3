@@ -33,16 +33,16 @@ public class TextFileUtil {
 			String productName;
 
 			InventoryRecord inventoryRecord;
-
-			// Checking and skipping if the first line is HEADER
+			
 			String recordFromFile = br.readLine();
+			//Checking for header
 			if (recordFromFile.toLowerCase().contains("sku") && recordFromFile.toLowerCase().contains("product name")
 					&& recordFromFile.toLowerCase().contains("quantity")
-					&& recordFromFile.toLowerCase().contains("price")) 
+					&& recordFromFile.toLowerCase().contains("price"))
 				recordFromFile = br.readLine();
 
-				while (recordFromFile != null) {
-
+			while (recordFromFile != null) {
+				if (!recordFromFile.trim().isEmpty()) {
 					StringTokenizer inventoryRecordTokens = new StringTokenizer(recordFromFile, delimiter);
 					if (inventoryRecordTokens.countTokens() != 4) {
 						throw new TextFileException("File contains corrupted rows",
@@ -64,8 +64,9 @@ public class TextFileUtil {
 						throw new TextFileException("File contains corrupted rows",
 								ErrorCodeConstants.CORRUPTED_FILE_ERROR_CODE);
 					}
-					recordFromFile = br.readLine();
 				}
+				recordFromFile = br.readLine();
+			}
 		} catch (FileNotFoundException e) {
 			logger.error("{} File not found. Error code: {}. ", inputFileName,
 					ErrorCodeConstants.FILE_NOT_FOUND_ERROR_CODE, e);
