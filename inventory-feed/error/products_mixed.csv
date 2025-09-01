@@ -1,0 +1,5 @@
+SKU,ProductName,Quantity,Price
+401,Item A,60,11.0
+badrowhere
+402,Item B,25,wrongprice
+403,Item C,70,13.5

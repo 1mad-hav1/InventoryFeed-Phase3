@@ -1,0 +1,332 @@
+2025-09-01 16:55:42 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file file1.csv
+2025-09-01 16:55:43 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:59 - Successfully processed file1.csv. Moved to processed folder
+2025-09-01 16:55:43 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file file2.csv
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:63 - Failed to process file2.csv. Moved to error folder
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_corrupted_1.csv
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.util.TextFileUtil:58 - Exception occured while processing inventory-feed\input\products_corrupted_1.csv file contents. Classifying file as corrupted file. Error code FL-101. 
+java.lang.NumberFormatException: For input string: "notanumber"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:51)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:49)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 16:55:44 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:73 - products_corrupted_1.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:61)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:49)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:77 - Successfully moved products_corrupted_1.csv to error folder
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_corrupted_2.csv
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.util.TextFileUtil:58 - Exception occured while processing inventory-feed\input\products_corrupted_2.csv file contents. Classifying file as corrupted file. Error code FL-101. 
+java.lang.NumberFormatException: For input string: "missingSKU"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:49)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:49)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 16:55:44 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:73 - products_corrupted_2.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:61)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:49)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:77 - Successfully moved products_corrupted_2.csv to error folder
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_good_1.csv
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:63 - Failed to process products_good_1.csv. Moved to error folder
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_good_2.csv
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:59 - Successfully processed products_good_2.csv. Moved to processed folder
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_mixed.csv
+2025-09-01 16:55:44 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:73 - products_mixed.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:45)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:49)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:77 - Successfully moved products_mixed.csv to error folder
+2025-09-01 16:55:44 [main] INFO  com.litmus7.inventoryfeed.controller.InventoryFeedController:31 - Files processed successfully for folder inventory-feed
+2025-09-01 16:56:20 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_good_1.csv
+2025-09-01 16:56:23 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:63 - Failed to process products_good_1.csv. Moved to error folder
+2025-09-01 16:56:23 [main] INFO  com.litmus7.inventoryfeed.controller.InventoryFeedController:31 - Files processed successfully for folder inventory-feed
+2025-09-01 17:00:53 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_good_1.csv
+2025-09-01 17:00:55 [main] WARN  com.litmus7.inventoryfeed.dao.InventoryFeedDAO:46 - Failed to insert data due to SQLException. Error code: SQL-100 
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '102' for key 'inventory.PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.litmus7.inventoryfeed.dao.InventoryFeedDAO.createInventoryRecords(InventoryFeedDAO.java:34)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 17:00:55 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:63 - Failed to process products_good_1.csv. Moved to error folder
+2025-09-01 17:00:55 [main] INFO  com.litmus7.inventoryfeed.controller.InventoryFeedController:31 - Files processed successfully for folder inventory-feed
+2025-09-01 17:02:06 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file file1.csv
+2025-09-01 17:02:07 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:59 - Successfully processed file1.csv. Moved to processed folder
+2025-09-01 17:02:07 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file file2.csv
+2025-09-01 17:02:09 [main] WARN  com.litmus7.inventoryfeed.dao.InventoryFeedDAO:46 - Failed to insert data due to SQLException. Error code: SQL-100 
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '102' for key 'inventory.PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.litmus7.inventoryfeed.dao.InventoryFeedDAO.createInventoryRecords(InventoryFeedDAO.java:34)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:63 - Failed to process file2.csv. Moved to error folder
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_corrupted_1.csv
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.util.TextFileUtil:58 - Exception occured while processing inventory-feed\input\products_corrupted_1.csv file contents. Classifying file as corrupted file. Error code FL-101. 
+java.lang.NumberFormatException: For input string: "notanumber"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:51)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:49)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 17:02:09 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:73 - products_corrupted_1.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:61)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:49)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:77 - Successfully moved products_corrupted_1.csv to error folder
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_corrupted_2.csv
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.util.TextFileUtil:58 - Exception occured while processing inventory-feed\input\products_corrupted_2.csv file contents. Classifying file as corrupted file. Error code FL-101. 
+java.lang.NumberFormatException: For input string: "missingSKU"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:49)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:49)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 17:02:09 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:73 - products_corrupted_2.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:61)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:49)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:77 - Successfully moved products_corrupted_2.csv to error folder
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_good_1.csv
+2025-09-01 17:02:09 [main] WARN  com.litmus7.inventoryfeed.dao.InventoryFeedDAO:46 - Failed to insert data due to SQLException. Error code: SQL-100 
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '102' for key 'inventory.PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.litmus7.inventoryfeed.dao.InventoryFeedDAO.createInventoryRecords(InventoryFeedDAO.java:34)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:63 - Failed to process products_good_1.csv. Moved to error folder
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_good_2.csv
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:59 - Successfully processed products_good_2.csv. Moved to processed folder
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:48 - Processing file products_mixed.csv
+2025-09-01 17:02:09 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:73 - products_mixed.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:45)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:49)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:28)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:77 - Successfully moved products_mixed.csv to error folder
+2025-09-01 17:02:09 [main] INFO  com.litmus7.inventoryfeed.controller.InventoryFeedController:31 - Files processed successfully for folder inventory-feed
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file1.csv
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:67 - Successfully processed file1.csv. Moved to processed folder
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file2.csv
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:67 - Successfully processed file2.csv. Moved to processed folder
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file products_corrupted_1.csv
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.util.TextFileUtil:58 - Exception occured while processing inventory-feed\input\products_corrupted_1.csv file contents. Classifying file as corrupted file. Error code FL-101. 
+java.lang.NumberFormatException: For input string: "notanumber"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:51)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:54:15 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:82 - products_corrupted_1.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:61)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:86 - Successfully moved products_corrupted_1.csv to error folder
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file products_corrupted_2.csv
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.util.TextFileUtil:58 - Exception occured while processing inventory-feed\input\products_corrupted_2.csv file contents. Classifying file as corrupted file. Error code FL-101. 
+java.lang.NumberFormatException: For input string: "missingSKU"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:49)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:54:15 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:82 - products_corrupted_2.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:61)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:86 - Successfully moved products_corrupted_2.csv to error folder
+2025-09-01 20:54:15 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file products_good_1.csv
+2025-09-01 20:54:16 [main] WARN  com.litmus7.inventoryfeed.dao.InventoryFeedDAO:46 - Failed to insert data due to SQLException. Error code: SQL-100 
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '101' for key 'inventory.PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.litmus7.inventoryfeed.dao.InventoryFeedDAO.createInventoryRecords(InventoryFeedDAO.java:34)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:64)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:54:16 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:72 - Failed to process products_good_1.csv. Moved to error folder
+2025-09-01 20:54:16 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file products_good_2.csv
+2025-09-01 20:54:16 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:67 - Successfully processed products_good_2.csv. Moved to processed folder
+2025-09-01 20:54:16 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file products_mixed.csv
+2025-09-01 20:54:16 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:82 - products_mixed.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:45)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:54:16 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:86 - Successfully moved products_mixed.csv to error folder
+2025-09-01 20:54:16 [main] INFO  com.litmus7.inventoryfeed.controller.InventoryFeedController:44 - Files processed successfully for folder inventory-feed. 	 Total number of files processed: 7, Number of files added to DB: 6, Number of corrupted files: 1 
+2025-09-01 20:57:01 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file1.csv
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:67 - Successfully processed file1.csv. Moved to processed folder
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file2.csv
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:67 - Successfully processed file2.csv. Moved to processed folder
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file products_corrupted_1.csv
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.util.TextFileUtil:58 - Exception occured while processing inventory-feed\input\products_corrupted_1.csv file contents. Classifying file as corrupted file. Error code FL-101. 
+java.lang.NumberFormatException: For input string: "notanumber"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:51)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:57:02 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:82 - products_corrupted_1.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:61)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:87 - Successfully moved products_corrupted_1.csv to error folder
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file products_corrupted_2.csv
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.util.TextFileUtil:58 - Exception occured while processing inventory-feed\input\products_corrupted_2.csv file contents. Classifying file as corrupted file. Error code FL-101. 
+java.lang.NumberFormatException: For input string: "missingSKU"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.parseInt(Integer.java:778)
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:49)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:57:02 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:82 - products_corrupted_2.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:61)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:87 - Successfully moved products_corrupted_2.csv to error folder
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file products_good_1.csv
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:67 - Successfully processed products_good_1.csv. Moved to processed folder
+2025-09-01 20:57:02 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file products_good_2.csv
+2025-09-01 20:57:03 [main] WARN  com.litmus7.inventoryfeed.dao.InventoryFeedDAO:46 - Failed to insert data due to SQLException. Error code: SQL-100 
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '201' for key 'inventory.PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.litmus7.inventoryfeed.dao.InventoryFeedDAO.createInventoryRecords(InventoryFeedDAO.java:34)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:64)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:57:03 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:72 - Failed to process products_good_2.csv. Moved to error folder
+2025-09-01 20:57:03 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file products_mixed.csv
+2025-09-01 20:57:03 [main] ERROR com.litmus7.inventoryfeed.service.InventoryFeedService:82 - products_mixed.csv contains corrupted entries. Error code: FL-101 
+com.litmus7.inventoryfeed.exception.TextFileException: File contains corrupted rows
+	at com.litmus7.inventoryfeed.util.TextFileUtil.readInventoryRecords(TextFileUtil.java:45)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:56)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:57:03 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:87 - Successfully moved products_mixed.csv to error folder
+2025-09-01 20:57:03 [main] INFO  com.litmus7.inventoryfeed.controller.InventoryFeedController:44 - Files processed successfully for folder inventory-feed. 	 Total number of files processed: 7, Number of files added to DB: 3, Number of corrupted files: 4 
+2025-09-01 20:58:54 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file3.csv
+2025-09-01 20:58:54 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:67 - Successfully processed file3.csv. Moved to processed folder
+2025-09-01 20:58:54 [main] INFO  com.litmus7.inventoryfeed.controller.InventoryFeedController:44 - Files processed successfully for folder inventory-feed. 	 Total number of files processed: 1, Number of files added to DB: 1, Number of corrupted files: 0 
+2025-09-01 20:59:43 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file4.csv
+2025-09-01 20:59:44 [main] WARN  com.litmus7.inventoryfeed.dao.InventoryFeedDAO:46 - Failed to insert data due to SQLException. Error code: SQL-100 
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '300' for key 'inventory.PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.litmus7.inventoryfeed.dao.InventoryFeedDAO.createInventoryRecords(InventoryFeedDAO.java:34)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:64)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 20:59:44 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:72 - Failed to process file4.csv. Moved to error folder
+2025-09-01 20:59:44 [main] INFO  com.litmus7.inventoryfeed.controller.InventoryFeedController:44 - Files processed successfully for folder inventory-feed. 	 Total number of files processed: 1, Number of files added to DB: 0, Number of corrupted files: 1 
+2025-09-01 21:06:18 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file5.csv
+2025-09-01 21:06:19 [main] WARN  com.litmus7.inventoryfeed.dao.InventoryFeedDAO:46 - Failed to insert data due to SQLException. Error code: SQL-100 
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '300' for key 'inventory.PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.litmus7.inventoryfeed.dao.InventoryFeedDAO.createInventoryRecords(InventoryFeedDAO.java:34)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:64)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 21:06:19 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:72 - Failed to process file5.csv. Moved to error folder
+2025-09-01 21:06:19 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file6.csv
+2025-09-01 21:06:19 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:67 - Successfully processed file6.csv. Moved to processed folder
+2025-09-01 21:06:19 [main] INFO  com.litmus7.inventoryfeed.controller.InventoryFeedController:47 - Files processed successfully for folder inventory-feed. 	 Total number of files processed: 2, Number of files added to DB: 1, Number of corrupted files: 1 
+2025-09-01 21:19:10 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file7.csv
+2025-09-01 21:19:11 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:67 - Successfully processed file7.csv. Moved to processed folder
+2025-09-01 21:19:11 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file8.csv
+2025-09-01 21:19:12 [main] WARN  com.litmus7.inventoryfeed.dao.InventoryFeedDAO:46 - Failed to insert data due to SQLException. Error code: SQL-100 
+java.sql.SQLIntegrityConstraintViolationException: Duplicate entry '101' for key 'inventory.PRIMARY'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:109)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084)
+	at com.litmus7.inventoryfeed.dao.InventoryFeedDAO.createInventoryRecords(InventoryFeedDAO.java:34)
+	at com.litmus7.inventoryfeed.service.InventoryFeedService.processInventoryFolder(InventoryFeedService.java:64)
+	at com.litmus7.inventoryfeed.controller.InventoryFeedController.processInventoryFolder(InventoryFeedController.java:30)
+	at com.litmus7.inventoryfeed.app.InventoryFeedApp.main(InventoryFeedApp.java:19)
+2025-09-01 21:19:12 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:72 - Failed to process file8.csv. Moved to error folder
+2025-09-01 21:19:12 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:54 - Processing file file9.csv
+2025-09-01 21:19:12 [main] INFO  com.litmus7.inventoryfeed.service.InventoryFeedService:67 - Successfully processed file9.csv. Moved to processed folder
+2025-09-01 21:19:12 [main] INFO  com.litmus7.inventoryfeed.controller.InventoryFeedController:47 - Files processed successfully for folder inventory-feed. 	 Total number of files processed: 3, Number of files added to DB: 2, Number of corrupted files: 1 
